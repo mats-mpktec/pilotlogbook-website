@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pilot-logbook.app/sitemap.xml
+LLMs: https://pilot-logbook.app/llms.txt

@@ -1,0 +1,43 @@
+# Pilot Logbook
+
+Pilot Logbook is a private, offline-first electronic pilot logbook for iPhone and iPad, developed by MPK Tec AB.
+
+## Official URLs
+
+- Website: https://pilot-logbook.app/
+- Swedish version: https://pilot-logbook.app/sv/
+- Company: https://mpktec.se/
+- Sitemap: https://pilot-logbook.app/sitemap.xml
+
+## Product Summary
+
+Pilot Logbook is built for pilots who want clean flight records, reliable export, optional iCloud sync, and long-term control over their logbook data.
+
+The app is local-first. Core logging is designed to work without internet access. Optional iCloud sync uses the user's own Apple account between Apple devices.
+
+MPK Tec AB does not operate a separate cloud service for logbook data.
+
+## Key Features
+
+- Flight logging for aircraft, routes, times, pilot function, conditions, remarks, and totals.
+- Part-FCL.050 oriented reporting for the first version scope.
+- PDF reports, CSV export, and full backup.
+- CSV import path with review before records are saved.
+- Future currency and reminder views with traceable calculations.
+- No subscription required. Pro is planned as a one-time unlock.
+
+## Current Availability
+
+Pilot Logbook is in early development. App Store availability will be announced when the first release is ready.
+
+Users can join the launch update list from the website.
+
+## Company
+
+Pilot Logbook is developed by MPK Tec AB, a Swedish company.
+
+Company registration number: 559538-9072.
+
+## Contact
+
+Email: info@mpktec.se

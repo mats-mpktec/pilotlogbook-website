@@ -1,0 +1,13 @@
+docs/
+.DS_Store
+
+# Local/source image files not referenced by the published site
+icon.PNG
+assets/icon-256.png
+assets/icon-512.png
+assets/hero.png
+assets/mock.png
+assets/iphone.png
+assets/iphone-cropped.png
+assets/og-image.png
+assets/ogtiny.png
